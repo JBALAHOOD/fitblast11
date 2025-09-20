@@ -1,6 +1,6 @@
 import React, { useState } from 'react'
 import { Link, useLocation } from 'react-router-dom'
-import { Home, Zap, User, PlayCircle, Menu, X } from 'lucide-react'
+import { Home, Zap, PlayCircle, Menu, X } from 'lucide-react'
 
 const Layout = ({ children }) => {
   const location = useLocation()
@@ -8,9 +8,7 @@ const Layout = ({ children }) => {
 
   const navItems = [
     { name: 'Home', path: '/', icon: Home },
-    { name: 'Generate', path: '/generator', icon: Zap },
-    { name: 'Workouts', path: '/workouts', icon: PlayCircle },
-    { name: 'Profile', path: '/profile', icon: User }
+    { name: 'Generate', path: '/generator', icon: Zap }
   ]
 
   return (
@@ -22,7 +20,7 @@ const Layout = ({ children }) => {
             {/* Logo */}
             <div className="flex-shrink-0">
               <Link to="/" className="text-white font-extrabold text-xl">
-                🔥 FitBlast
+                🔥 NoGymFit
               </Link>
             </div>
 

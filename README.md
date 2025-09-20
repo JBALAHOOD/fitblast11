@@ -1,4 +1,4 @@
-# FitBlast - AI-Powered Home Workouts
+# NoGymFit - AI-Powered Home Workouts
 
 A modern, responsive fitness application built with React and Vite that generates personalized AI-powered workouts for home fitness enthusiasts.
 
@@ -38,7 +38,7 @@ A modern, responsive fitness application built with React and Vite that generate
 ## 🏗️ Project Structure
 
 ```
-fitblast/
+nogymfit/
 ├── src/
 │   ├── components/
 │   │   └── Layout.jsx          # Main layout with navigation
@@ -67,8 +67,8 @@ fitblast/
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/fitblast.git
-   cd fitblast
+   git clone https://github.com/yourusername/nogymfit.git
+cd nogymfit
    ```
 
 2. **Install dependencies**
@@ -177,4 +177,4 @@ If you have any questions or need help, please open an issue on GitHub.
 
 ---
 
-**FitBlast** - Transform your fitness journey with AI-powered home workouts! 💪✨
+**NoGymFit** - Transform your fitness journey with AI-powered home workouts! 💪✨

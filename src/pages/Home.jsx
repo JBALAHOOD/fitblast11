@@ -64,10 +64,10 @@ const Home = () => {
                 </button>
               </Link>
               
-              <Link to="/workouts">
+              <Link to="/generator">
                 <button className="btn-secondary">
                   <Play className="w-5 h-5 mr-2" />
-                  Try Sample Workout
+                  Start Training
                 </button>
               </Link>
             </div>

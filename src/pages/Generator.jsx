@@ -22,86 +22,86 @@ const Generator = () => {
   const exerciseDatabase = {
     full_body: {
       beginner: [
-        { name: 'Marching in Place', reps: '30 seconds', description: 'Lift knees alternately while standing in place', calories: 3 },
-        { name: 'Wall Push-ups', reps: '8-12 reps', description: 'Stand arm\'s length from wall, push against it', calories: 4 },
-        { name: 'Chair Squats', reps: '8-12 reps', description: 'Sit and stand from a chair without using hands', calories: 5 },
-        { name: 'Arm Circles', reps: '15 each direction', description: 'Extend arms and make small circles', calories: 2 },
-        { name: 'Standing Side Bends', reps: '10 each side', description: 'Stand tall and bend sideways at waist', calories: 3 }
+        { name: 'Marching in Place', reps: '30 seconds', description: 'Lift knees alternately while standing in place', calories: 3, image: '🚶‍♂️' },
+        { name: 'Wall Push-ups', reps: '8-12 reps', description: 'Stand arm\'s length from wall, push against it', calories: 4, image: '🤲' },
+        { name: 'Chair Squats', reps: '8-12 reps', description: 'Sit and stand from a chair without using hands', calories: 5, image: '🪑' },
+        { name: 'Arm Circles', reps: '15 each direction', description: 'Extend arms and make small circles', calories: 2, image: '🔄' },
+        { name: 'Standing Side Bends', reps: '10 each side', description: 'Stand tall and bend sideways at waist', calories: 3, image: '🤸‍♀️' }
       ],
       intermediate: [
-        { name: 'Jumping Jacks', reps: '30-45 seconds', description: 'Jump while spreading legs and raising arms overhead', calories: 8 },
-        { name: 'Push-ups', reps: '10-15 reps', description: 'Start in plank position, lower body and push back up', calories: 6 },
-        { name: 'Bodyweight Squats', reps: '15-20 reps', description: 'Stand with feet shoulder-width apart, squat down', calories: 7 },
-        { name: 'Mountain Climbers', reps: '30 seconds', description: 'Plank position, alternate bringing knees to chest', calories: 9 },
-        { name: 'Lunges', reps: '10 each leg', description: 'Step forward and lower back knee toward ground', calories: 6 },
-        { name: 'Plank', reps: '30-45 seconds', description: 'Hold straight body position on forearms', calories: 5 }
+        { name: 'Jumping Jacks', reps: '30-45 seconds', description: 'Jump while spreading legs and raising arms overhead', calories: 8, image: '🤸‍♂️' },
+        { name: 'Push-ups', reps: '10-15 reps', description: 'Start in plank position, lower body and push back up', calories: 6, image: '💪' },
+        { name: 'Bodyweight Squats', reps: '15-20 reps', description: 'Stand with feet shoulder-width apart, squat down', calories: 7, image: '🏋️‍♀️' },
+        { name: 'Mountain Climbers', reps: '30 seconds', description: 'Plank position, alternate bringing knees to chest', calories: 9, image: '🏔️' },
+        { name: 'Lunges', reps: '10 each leg', description: 'Step forward and lower back knee toward ground', calories: 6, image: '🦵' },
+        { name: 'Plank', reps: '30-45 seconds', description: 'Hold straight body position on forearms', calories: 5, image: '🏗️' }
       ],
       advanced: [
-        { name: 'Burpees', reps: '8-12 reps', description: 'Squat, jump back to plank, push-up, jump forward, jump up', calories: 12 },
-        { name: 'Diamond Push-ups', reps: '8-15 reps', description: 'Push-ups with hands forming diamond shape', calories: 8 },
-        { name: 'Jump Squats', reps: '12-20 reps', description: 'Squat down then explode up into a jump', calories: 10 },
-        { name: 'Pike Push-ups', reps: '8-12 reps', description: 'Downward dog position, lower head toward hands', calories: 7 },
-        { name: 'Single-leg Deadlifts', reps: '8 each leg', description: 'Balance on one leg, hinge at hip', calories: 6 }
+        { name: 'Burpees', reps: '8-12 reps', description: 'Squat, jump back to plank, push-up, jump forward, jump up', calories: 12, image: '🔥' },
+        { name: 'Diamond Push-ups', reps: '8-15 reps', description: 'Push-ups with hands forming diamond shape', calories: 8, image: '💎' },
+        { name: 'Jump Squats', reps: '12-20 reps', description: 'Squat down then explode up into a jump', calories: 10, image: '⚡' },
+        { name: 'Pike Push-ups', reps: '8-12 reps', description: 'Downward dog position, lower head toward hands', calories: 7, image: '🔺' },
+        { name: 'Single-leg Deadlifts', reps: '8 each leg', description: 'Balance on one leg, hinge at hip', calories: 6, image: '🦩' }
       ]
     },
     upper_body: {
       beginner: [
-        { name: 'Wall Push-ups', reps: '10-15 reps', description: 'Stand arm\'s length from wall, push against it', calories: 4 },
-        { name: 'Arm Circles', reps: '20 each direction', description: 'Extend arms and make circles', calories: 3 },
-        { name: 'Shoulder Shrugs', reps: '15 reps', description: 'Lift shoulders up toward ears', calories: 2 },
-        { name: 'Tricep Dips (Chair)', reps: '8-12 reps', description: 'Sit on chair edge, lower body using arms', calories: 5 }
+        { name: 'Wall Push-ups', reps: '10-15 reps', description: 'Stand arm\'s length from wall, push against it', calories: 4, image: '🤲' },
+        { name: 'Arm Circles', reps: '20 each direction', description: 'Extend arms and make circles', calories: 3, image: '🔄' },
+        { name: 'Shoulder Shrugs', reps: '15 reps', description: 'Lift shoulders up toward ears', calories: 2, image: '🤷‍♂️' },
+        { name: 'Tricep Dips (Chair)', reps: '8-12 reps', description: 'Sit on chair edge, lower body using arms', calories: 5, image: '🪑' }
       ],
       intermediate: [
-        { name: 'Push-ups', reps: '12-20 reps', description: 'Standard push-up position', calories: 6 },
-        { name: 'Pike Push-ups', reps: '8-12 reps', description: 'Downward dog position push-ups', calories: 7 },
-        { name: 'Tricep Dips', reps: '10-15 reps', description: 'Dips using chair or bench', calories: 6 },
-        { name: 'Plank to Downward Dog', reps: '10-15 reps', description: 'Move from plank to downward dog', calories: 5 }
+        { name: 'Push-ups', reps: '12-20 reps', description: 'Standard push-up position', calories: 6, image: '💪' },
+        { name: 'Pike Push-ups', reps: '8-12 reps', description: 'Downward dog position push-ups', calories: 7, image: '🔺' },
+        { name: 'Tricep Dips', reps: '10-15 reps', description: 'Dips using chair or bench', calories: 6, image: '💺' },
+        { name: 'Plank to Downward Dog', reps: '10-15 reps', description: 'Move from plank to downward dog', calories: 5, image: '🧘‍♀️' }
       ],
       advanced: [
-        { name: 'Diamond Push-ups', reps: '10-20 reps', description: 'Hands in diamond shape', calories: 8 },
-        { name: 'Handstand Push-ups', reps: '5-10 reps', description: 'Push-ups against wall in handstand', calories: 10 },
-        { name: 'Archer Push-ups', reps: '6-12 reps', description: 'Push-up with weight shifted to one arm', calories: 9 },
-        { name: 'Pseudo Planche Push-ups', reps: '5-10 reps', description: 'Hands positioned lower, lean forward', calories: 11 }
+        { name: 'Diamond Push-ups', reps: '10-20 reps', description: 'Hands in diamond shape', calories: 8, image: '💎' },
+        { name: 'Handstand Push-ups', reps: '5-10 reps', description: 'Push-ups against wall in handstand', calories: 10, image: '🤸‍♂️' },
+        { name: 'Archer Push-ups', reps: '6-12 reps', description: 'Push-up with weight shifted to one arm', calories: 9, image: '🏹' },
+        { name: 'Pseudo Planche Push-ups', reps: '5-10 reps', description: 'Hands positioned lower, lean forward', calories: 11, image: '🚀' }
       ]
     },
     lower_body: {
       beginner: [
-        { name: 'Chair Squats', reps: '10-15 reps', description: 'Sit and stand from chair', calories: 5 },
-        { name: 'Standing Marches', reps: '20 each leg', description: 'Lift knees while standing', calories: 4 },
-        { name: 'Calf Raises', reps: '15-20 reps', description: 'Rise up on toes', calories: 3 },
-        { name: 'Wall Sits', reps: '20-30 seconds', description: 'Sit against wall with thighs parallel to floor', calories: 6 }
+        { name: 'Chair Squats', reps: '10-15 reps', description: 'Sit and stand from chair', calories: 5, image: '🪑' },
+        { name: 'Standing Marches', reps: '20 each leg', description: 'Lift knees while standing', calories: 4, image: '🚶‍♀️' },
+        { name: 'Calf Raises', reps: '15-20 reps', description: 'Rise up on toes', calories: 3, image: '🦵' },
+        { name: 'Wall Sits', reps: '20-30 seconds', description: 'Sit against wall with thighs parallel to floor', calories: 6, image: '🧱' }
       ],
       intermediate: [
-        { name: 'Bodyweight Squats', reps: '15-25 reps', description: 'Standard squats', calories: 7 },
-        { name: 'Lunges', reps: '12 each leg', description: 'Step forward into lunge position', calories: 6 },
-        { name: 'Single-leg Glute Bridges', reps: '10 each leg', description: 'Bridge with one leg extended', calories: 5 },
-        { name: 'Step-ups', reps: '10 each leg', description: 'Step up onto chair or platform', calories: 8 }
+        { name: 'Bodyweight Squats', reps: '15-25 reps', description: 'Standard squats', calories: 7, image: '🏋️‍♀️' },
+        { name: 'Lunges', reps: '12 each leg', description: 'Step forward into lunge position', calories: 6, image: '🦵' },
+        { name: 'Single-leg Glute Bridges', reps: '10 each leg', description: 'Bridge with one leg extended', calories: 5, image: '🌉' },
+        { name: 'Step-ups', reps: '10 each leg', description: 'Step up onto chair or platform', calories: 8, image: '📈' }
       ],
       advanced: [
-        { name: 'Jump Squats', reps: '15-25 reps', description: 'Explosive squat jumps', calories: 10 },
-        { name: 'Bulgarian Split Squats', reps: '10 each leg', description: 'Rear foot elevated split squats', calories: 8 },
-        { name: 'Single-leg Squats', reps: '5-10 each leg', description: 'Pistol squats or assisted', calories: 12 },
-        { name: 'Lateral Lunges', reps: '12 each side', description: 'Lunge to the side', calories: 7 }
+        { name: 'Jump Squats', reps: '15-25 reps', description: 'Explosive squat jumps', calories: 10, image: '⚡' },
+        { name: 'Bulgarian Split Squats', reps: '10 each leg', description: 'Rear foot elevated split squats', calories: 8, image: '🇧🇬' },
+        { name: 'Single-leg Squats', reps: '5-10 each leg', description: 'Pistol squats or assisted', calories: 12, image: '🔫' },
+        { name: 'Lateral Lunges', reps: '12 each side', description: 'Lunge to the side', calories: 7, image: '↔️' }
       ]
     },
     cardio: {
       beginner: [
-        { name: 'Marching in Place', reps: '45 seconds', description: 'Lift knees while marching', calories: 5 },
-        { name: 'Step Touch', reps: '45 seconds', description: 'Step side to side', calories: 4 },
-        { name: 'Arm Swings', reps: '30 seconds', description: 'Swing arms back and forth', calories: 3 },
-        { name: 'Gentle Jumping Jacks', reps: '30 seconds', description: 'Low impact jumping jacks', calories: 6 }
+        { name: 'Marching in Place', reps: '45 seconds', description: 'Lift knees while marching', calories: 5, image: '🚶‍♂️' },
+        { name: 'Step Touch', reps: '45 seconds', description: 'Step side to side', calories: 4, image: '👣' },
+        { name: 'Arm Swings', reps: '30 seconds', description: 'Swing arms back and forth', calories: 3, image: '🤗' },
+        { name: 'Gentle Jumping Jacks', reps: '30 seconds', description: 'Low impact jumping jacks', calories: 6, image: '🤸‍♀️' }
       ],
       intermediate: [
-        { name: 'Jumping Jacks', reps: '45 seconds', description: 'Full jumping jacks', calories: 8 },
-        { name: 'High Knees', reps: '30 seconds', description: 'Run in place with high knees', calories: 9 },
-        { name: 'Butt Kickers', reps: '30 seconds', description: 'Kick heels toward glutes', calories: 7 },
-        { name: 'Mountain Climbers', reps: '30 seconds', description: 'Fast alternating knee drives', calories: 10 }
+        { name: 'Jumping Jacks', reps: '45 seconds', description: 'Full jumping jacks', calories: 8, image: '🤸‍♂️' },
+        { name: 'High Knees', reps: '30 seconds', description: 'Run in place with high knees', calories: 9, image: '🏃‍♂️' },
+        { name: 'Butt Kickers', reps: '30 seconds', description: 'Kick heels toward glutes', calories: 7, image: '🦵' },
+        { name: 'Mountain Climbers', reps: '30 seconds', description: 'Fast alternating knee drives', calories: 10, image: '🏔️' }
       ],
       advanced: [
-        { name: 'Burpees', reps: '45 seconds', description: 'Full burpee movement', calories: 15 },
-        { name: 'Jump Rope (imaginary)', reps: '60 seconds', description: 'Jump rope motion without rope', calories: 12 },
-        { name: 'Sprint in Place', reps: '30 seconds', description: 'Maximum effort running in place', calories: 14 },
-        { name: 'Plank Jacks', reps: '45 seconds', description: 'Jumping jacks in plank position', calories: 11 }
+        { name: 'Burpees', reps: '45 seconds', description: 'Full burpee movement', calories: 15, image: '🔥' },
+        { name: 'Jump Rope (imaginary)', reps: '60 seconds', description: 'Jump rope motion without rope', calories: 12, image: '🪢' },
+        { name: 'Sprint in Place', reps: '30 seconds', description: 'Maximum effort running in place', calories: 14, image: '💨' },
+        { name: 'Plank Jacks', reps: '45 seconds', description: 'Jumping jacks in plank position', calories: 11, image: '🏗️' }
       ]
     }
   }
@@ -431,7 +431,12 @@ const Generator = () => {
             {generatedWorkout.exercises.map((exercise, index) => (
               <div key={index} className="bg-gray-800/50 rounded-lg p-6">
                 <div className="flex items-start justify-between mb-3">
-                  <h4 className="text-lg font-semibold text-white">{exercise.name}</h4>
+                  <div className="flex items-center gap-3">
+                    <span className="text-2xl" role="img" aria-label="exercise icon">
+                      {exercise.image}
+                    </span>
+                    <h4 className="text-lg font-semibold text-white">{exercise.name}</h4>
+                  </div>
                   <div className="text-orange-400 font-medium">{exercise.reps}</div>
                 </div>
                 <p className="text-gray-300 text-sm">{exercise.description}</p>
@@ -446,11 +451,9 @@ const Generator = () => {
             >
               Generate Another
             </button>
-            <Link to="/workouts">
-              <button className="btn-primary">
-                Save to Workouts
-              </button>
-            </Link>
+            <button className="btn-primary">
+              Start Workout
+            </button>
           </div>
         </div>
       )}
